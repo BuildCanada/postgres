@@ -33,6 +33,7 @@
         ../ext/pg_net.nix
         ../ext/pg_hashids.nix
         ../ext/pgsodium.nix
+        ../ext/pg_documentdb.nix
         ../ext/pg_graphql
         ../ext/pg_stat_monitor.nix
         ../ext/pg_jsonschema
